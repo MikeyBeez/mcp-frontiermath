@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "frontiermath": {
+      "command": "node",
+      "args": ["/Users/bard/Code/mcp-frontiermath/src/index.js"],
+      "description": "FrontierMath problem solving capabilities"
+    }
+  }
+}
